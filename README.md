@@ -70,6 +70,8 @@ I am particularly interested in how software works and in understanding systems 
 | **Applications** | Graphics and rendering, web technologies, software architecture |
 | **Collaboration** | Peer learning and team projects |
 
+<img width="1200" height="400" alt="city" src="https://github.com/user-attachments/assets/efc6017b-6d89-4385-bdb9-cab85599ad10" />
+
 ## GitHub Statistics
 
 <div align="center">
