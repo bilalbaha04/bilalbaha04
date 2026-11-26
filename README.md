@@ -71,8 +71,8 @@ I am particularly interested in how software works and in understanding systems 
 | **Collaboration** | Peer learning and team projects |
 
 ## Validated projects
-<img width="80" height="80" alt="libft" src="https://github.com/user-attachments/assets/25f1bfb0-f723-4866-96ea-c655807e0080" />
-<img width="80" height="80" alt="ft_printf" src="https://github.com/user-attachments/assets/8715980f-75ba-45ad-b77a-40799c9f177c" />
+<img width="100" height="100" alt="libft" src="https://github.com/user-attachments/assets/25f1bfb0-f723-4866-96ea-c655807e0080" />
+<img width="100" height="100" alt="ft_printf" src="https://github.com/user-attachments/assets/8715980f-75ba-45ad-b77a-40799c9f177c" />
 
 <img width="1200" height="400" alt="city" src="https://github.com/user-attachments/assets/efc6017b-6d89-4385-bdb9-cab85599ad10" />
 
