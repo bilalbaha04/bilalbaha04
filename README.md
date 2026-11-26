@@ -79,8 +79,8 @@ I am particularly interested in how software works and in understanding systems 
 ## GitHub Statistics
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=darwinbh&show_icons=true&theme=dark&title_color=e0454f&icon_color=e0454f&hide_border=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=darwinbh&layout=compact&theme=dark&title_color=e0454f&icon_color=e0454f&hide_border=true" alt="Top languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=bilalbaha04&show_icons=true&theme=dark&title_color=e0454f&icon_color=e0454f&hide_border=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bilalbaha04&layout=compact&theme=dark&title_color=e0454f&icon_color=e0454f&hide_border=true" alt="Top languages" />
 </div>
 
 ---
