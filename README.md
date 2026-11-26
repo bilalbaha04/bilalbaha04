@@ -4,7 +4,7 @@
 
 <br/>
 
-[![1337](https://img.shields.io/badge/1337-Student-8b0000?style=for-the-badge&logo=42)](https://1337.ma/)
+[![1337](https://img.shields.io/badge/1337-Student-8b0000?style=for-the-badge&logo=42)](https://bbaha@student.1337.ma/)
 [![GitHub](https://img.shields.io/badge/GitHub-bilalbaha04-0a0a0a?style=for-the-badge&logo=github)](https://github.com/bilalbaha04)
 
 </div>
