@@ -76,6 +76,12 @@ I am particularly interested in how software works and in understanding systems 
 
 <img width="1200" height="400" alt="city" src="https://github.com/user-attachments/assets/efc6017b-6d89-4385-bdb9-cab85599ad10" />
 
+## 3D Contributions
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/bilalbaha04/bilalbaha04/main/profile-3d-contrib/profile-night-view.svg" width="100%" alt="3D contribution graph" />
+</div>
+
 ## GitHub Statistics
 
 <div align="center">
