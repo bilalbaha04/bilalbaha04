@@ -1,6 +1,6 @@
 <div align="center">
-
-<img src="https://raw.githubusercontent.com/bilalbaha04/bilalbaha04/main/banner.svg" width="100%" alt="Neji, Software Engineering Student at 1337, 42 Network" />
+<a href="https://github.com/bilalbaha04">
+  <img src="https://raw.githubusercontent.com/bilalbaha04/bilalbaha04/main/banner.svg" width="100%" alt="Neji, Software Engineering Student at 1337, 42 Network" />
 
 <br/>
 
