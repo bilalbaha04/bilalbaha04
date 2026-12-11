@@ -48,7 +48,7 @@ I am particularly interested in how software works and in understanding systems 
 <td><b>Tools</b></td>
 <td>
   <img src="https://www.readmecodegen.com/api/social-icon?name=git&size=48&animation=glow" alt="Git" title="Git" />
-  <img src="https://www.readmecodegen.com/api/social-icon?name=refinedgithub&size=48&animation=glow" alt="GitHub" title="GitHub" />
+  <img src="https://www.readmecodegen.com/api/social-icon?name=refinedgithub&size=48&animation=glow&color=404040" alt="GitHub" title="GitHub" />
   <img src="https://www.readmecodegen.com/api/social-icon?name=docker&size=48&animation=glow" alt="Docker" title="Docker" />
   <img src="https://www.readmecodegen.com/api/social-icon?name=vscode&size=48&animation=glow" alt="VS Code" title="VS Code" />
 </td>
