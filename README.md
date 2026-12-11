@@ -22,8 +22,7 @@ I am particularly interested in how software works and in understanding systems 
 <tr>
 <td><b>Programming Languages</b></td>
 <td>
-  <img src="https://www.readmecodegen.com/api/social-icon?name=c&size=48&animation=glow&color=%23dc2626" alt="C" title="C" />
-  <img src="https://www.readmecodegen.com/api/social-icon?name=cplusplus&size=48&theme=dark&animation=glow&color=%23dc2626" alt="C++" title="C++" />
+  <img src="https://www.readmecodegen.com/api/social-icon?name=c&size=48&animation=glow&color=2563EB" alt="C" title="C" />
   <img src="https://www.readmecodegen.com/api/social-icon?name=python&size=48&animation=glow" alt="Python" title="Python" />
   <img src="https://www.readmecodegen.com/api/social-icon?name=gnubash&size=48&animation=glow" alt="Bash" title="Bash" />
   <img src="https://www.readmecodegen.com/api/social-icon?name=fishshell&size=48&animation=glow" alt="Fish shell" title="Fish shell" />
@@ -34,7 +33,6 @@ I am particularly interested in how software works and in understanding systems 
 <td>
   <img src="https://www.readmecodegen.com/api/social-icon?name=html5&size=48&animation=glow" alt="HTML5" title="HTML5" />
   <img src="https://www.readmecodegen.com/api/social-icon?name=css3&size=48&animation=glow" alt="CSS3" title="CSS3" />
-  <img src="https://www.readmecodegen.com/api/social-icon?name=javascript&size=48&animation=glow" alt="JavaScript" title="JavaScript" />
 </td>
 </tr>
 <tr>
