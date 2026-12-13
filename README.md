@@ -20,33 +20,29 @@ I am particularly interested in how software works and in understanding systems 
 <div align="center">
 <table>
 <tr>
-<td><b>Programming Languages</b></td>
-<td>
+<td align="center"><b>Programming Languages</b></td>
+<td align="center"><b>Web</b></td>
+<td align="center"><b>Systems & Computer Science</b></td>
+<td align="center"><b>Tools</b></td>
+</tr>
+<tr>
+<td align="center">
   <img src="https://www.readmecodegen.com/api/social-icon?name=c&size=48&animation=glow&color=2563EB" alt="C" title="C" />
   <img src="https://www.readmecodegen.com/api/social-icon?name=python&size=48&animation=glow" alt="Python" title="Python" />
   <img src="https://www.readmecodegen.com/api/social-icon?name=gnubash&size=48&animation=glow" alt="Bash" title="Bash" />
   <img src="https://www.readmecodegen.com/api/social-icon?name=fishshell&size=48&animation=glow" alt="Fish shell" title="Fish shell" />
 </td>
-</tr>
-<tr>
-<td><b>Web</b></td>
-<td>
+<td align="center">
   <img src="https://www.readmecodegen.com/api/social-icon?name=html5&size=48&animation=glow" alt="HTML5" title="HTML5" />
   <img src="https://www.readmecodegen.com/api/social-icon?name=css3&size=48&animation=glow" alt="CSS3" title="CSS3" />
 </td>
-</tr>
-<tr>
-<td><b>Systems and Computer Science</b></td>
-<td>
+<td align="center">
   <img src="https://www.readmecodegen.com/api/social-icon?name=linux&size=48&animation=glow" alt="Linux" title="Unix / Linux" />
   <img src="https://www.readmecodegen.com/api/social-icon?name=memory&size=48&animation=glow" alt="Memory management" title="Memory Management" />
   <img src="https://www.readmecodegen.com/api/social-icon?name=database&size=48&animation=glow" alt="Data structures" title="Data Structures" />
   <img src="https://www.readmecodegen.com/api/social-icon?name=thealgorithms&size=48&animation=glow" alt="Algorithms" title="Algorithms" />
 </td>
-</tr>
-<tr>
-<td><b>Tools</b></td>
-<td>
+<td align="center">
   <img src="https://www.readmecodegen.com/api/social-icon?name=git&size=48&animation=glow" alt="Git" title="Git" />
   <img src="https://www.readmecodegen.com/api/social-icon?name=refinedgithub&size=48&animation=glow&color=404040" alt="GitHub" title="GitHub" />
   <img src="https://www.readmecodegen.com/api/social-icon?name=docker&size=48&animation=glow" alt="Docker" title="Docker" />
